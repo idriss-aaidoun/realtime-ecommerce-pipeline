@@ -1,0 +1,14 @@
+# Environnement virtuel Python
+.venv/
+__pycache__/
+*.pyc
+
+# Fichiers de données locaux (générés en continu)
+data/
+*.csv
+*.db
+*.duckdb
+
+# Fichiers de configuration d'éditeurs
+.vscode/
+.idea/
